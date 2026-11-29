@@ -1,0 +1,39 @@
+X-Sample-Note: Fictional training sample. All names, domains and IPs are invented or from documentation ranges.
+Return-Path: <accounts@acme-1ogistics.co.uk>
+Received: from smtp.acme-1ogistics.co.uk (unknown [198.51.100.23]) by
+ mx.acme-logistics.co.uk with ESMTPS; Tue, 24 Nov 2026 14:40:11 +0000
+Authentication-Results: mx.acme-logistics.co.uk; spf=pass
+ smtp.mailfrom=acme-1ogistics.co.uk; dkim=pass header.d=acme-1ogistics.co.uk;
+ dmarc=pass header.from=acme-1ogistics.co.uk
+From: Accounts Payable <accounts@acme-1ogistics.co.uk>
+To: finance@acme-logistics.co.uk
+Subject: Overdue invoice INV-4471 - payment details updated
+Date: Tue, 24 Nov 2026 14:40:00 +0000
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="===============1693258779618707572=="
+
+--===============1693258779618707572==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Hi,
+
+Please find attached invoice INV-4471, which is now overdue.
+Our bank details have changed - please use the details in the attached docume=
+nt for this and future payments.
+
+Kind regards,
+Accounts Payable
+
+--===============1693258779618707572==
+Content-Type: text/html
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="INV-4471.pdf.html"
+MIME-Version: 1.0
+
+PGh0bWw+PGJvZHk+PHNjcmlwdD4vKiB0cmFpbmluZyBzYW1wbGU6IGFuIEhUTUwtc211Z2dsaW5n
+IHBhZ2Ugd291bGQgcmVidWlsZCBhIGZpbGUgaGVyZTsgdGhpcyBvbmUgb25seSBzaG93cyB0ZXh0
+ICovCmRvY3VtZW50LmJvZHkuaW5uZXJUZXh0PSdMb2FkaW5nIGRvY3VtZW50Li4uJzs8L3Njcmlw
+dD48L2JvZHk+PC9odG1sPg==
+
+--===============1693258779618707572==--

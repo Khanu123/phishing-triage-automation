@@ -1,0 +1,6 @@
+Pasted from a threat-intel email (defanged):
+hxxps://rnicrosoft-secure-login[.]top/owa/verify
+mail-recovery[.]xyz
+203.0.113[.]45
+reply-to: it-helpdesk[at]mail-recovery[.]xyz
+internal relay 10.20.0.5 (should be ignored)

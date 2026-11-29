@@ -1,0 +1,274 @@
+[
+ {
+  "_comment": "Recorded-style fixtures. Shapes follow the VirusTotal v3, AbuseIPDB v2 and URLhaus v1 API docs; every indicator is fictional."
+ },
+ {
+  "method": "GET",
+  "url": "https://www.virustotal.com/api/v3/urls/aHR0cHM6Ly9ybmljcm9zb2Z0LXNlY3VyZS1sb2dpbi50b3Avb3dhL3ZlcmlmeT91c2VyPWFteS5qb25lcw",
+  "status": 200,
+  "body": {
+   "data": {
+    "type": "urls",
+    "id": "aHR0cHM6Ly9ybmljcm9zb2Z0LXNlY3VyZS1sb2dpbi50b3Avb3dhL3ZlcmlmeT91c2VyPWFteS5qb25lcw",
+    "attributes": {
+     "last_analysis_stats": {
+      "malicious": 14,
+      "suspicious": 3,
+      "harmless": 58,
+      "undetected": 19,
+      "timeout": 0
+     },
+     "reputation": -12,
+     "last_final_url": "https://rnicrosoft-secure-login.top/owa/verify?user=amy.jones"
+    }
+   }
+  }
+ },
+ {
+  "method": "GET",
+  "url": "https://www.virustotal.com/api/v3/domains/rnicrosoft-secure-login.top",
+  "status": 200,
+  "body": {
+   "data": {
+    "type": "domains",
+    "id": "rnicrosoft-secure-login.top",
+    "attributes": {
+     "last_analysis_stats": {
+      "malicious": 11,
+      "suspicious": 2,
+      "harmless": 60,
+      "undetected": 21,
+      "timeout": 0
+     },
+     "creation_date": 1795046400,
+     "reputation": -20
+    }
+   }
+  }
+ },
+ {
+  "method": "GET",
+  "url": "https://www.virustotal.com/api/v3/domains/mail-recovery.xyz",
+  "status": 200,
+  "body": {
+   "data": {
+    "type": "domains",
+    "id": "mail-recovery.xyz",
+    "attributes": {
+     "last_analysis_stats": {
+      "malicious": 4,
+      "suspicious": 1,
+      "harmless": 66,
+      "undetected": 23,
+      "timeout": 0
+     }
+    }
+   }
+  }
+ },
+ {
+  "method": "GET",
+  "url": "https://www.virustotal.com/api/v3/ip_addresses/203.0.113.45",
+  "status": 200,
+  "body": {
+   "data": {
+    "type": "ip_addresses",
+    "id": "203.0.113.45",
+    "attributes": {
+     "last_analysis_stats": {
+      "malicious": 6,
+      "suspicious": 2,
+      "harmless": 70,
+      "undetected": 16,
+      "timeout": 0
+     },
+     "country": "NL",
+     "as_owner": "Example Hosting BV"
+    }
+   }
+  }
+ },
+ {
+  "method": "GET",
+  "url": "https://www.virustotal.com/api/v3/domains/acme-1ogistics.co.uk",
+  "status": 200,
+  "body": {
+   "data": {
+    "type": "domains",
+    "id": "acme-1ogistics.co.uk",
+    "attributes": {
+     "last_analysis_stats": {
+      "malicious": 2,
+      "suspicious": 1,
+      "harmless": 70,
+      "undetected": 21,
+      "timeout": 0
+     },
+     "creation_date": 1795132800
+    }
+   }
+  }
+ },
+ {
+  "method": "GET",
+  "url": "https://www.virustotal.com/api/v3/ip_addresses/198.51.100.23",
+  "status": 200,
+  "body": {
+   "data": {
+    "type": "ip_addresses",
+    "id": "198.51.100.23",
+    "attributes": {
+     "last_analysis_stats": {
+      "malicious": 0,
+      "suspicious": 0,
+      "harmless": 75,
+      "undetected": 19,
+      "timeout": 0
+     }
+    }
+   }
+  }
+ },
+ {
+  "method": "GET",
+  "url": "https://www.virustotal.com/api/v3/files/27fe95ed8dc6b535728f9ebf1db8a0e1caef14d7b89219ef0f8f453df7a7885e",
+  "status": 200,
+  "body": {
+   "data": {
+    "type": "files",
+    "id": "27fe95ed8dc6b535728f9ebf1db8a0e1caef14d7b89219ef0f8f453df7a7885e",
+    "attributes": {
+     "last_analysis_stats": {
+      "malicious": 9,
+      "suspicious": 0,
+      "harmless": 0,
+      "undetected": 53,
+      "timeout": 0
+     },
+     "meaningful_name": "INV-4471.pdf.html",
+     "type_description": "HTML",
+     "popular_threat_classification": {
+      "suggested_threat_label": "trojan.htmlsmuggling/phish"
+     }
+    }
+   }
+  }
+ },
+ {
+  "method": "GET",
+  "url": "https://www.virustotal.com/api/v3/domains/intranet.acme-logistics.co.uk",
+  "status": 200,
+  "body": {
+   "data": {
+    "type": "domains",
+    "id": "intranet.acme-logistics.co.uk",
+    "attributes": {
+     "last_analysis_stats": {
+      "malicious": 0,
+      "suspicious": 0,
+      "harmless": 68,
+      "undetected": 26,
+      "timeout": 0
+     }
+    }
+   }
+  }
+ },
+ {
+  "method": "GET",
+  "url": "https://www.virustotal.com/api/v3/domains/acme-logistics.co.uk",
+  "status": 200,
+  "body": {
+   "data": {
+    "type": "domains",
+    "id": "acme-logistics.co.uk",
+    "attributes": {
+     "last_analysis_stats": {
+      "malicious": 0,
+      "suspicious": 0,
+      "harmless": 70,
+      "undetected": 24,
+      "timeout": 0
+     },
+     "creation_date": 1235952000
+    }
+   }
+  }
+ },
+ {
+  "method": "GET",
+  "url": "https://api.abuseipdb.com/api/v2/check",
+  "params": {
+   "ipAddress": "203.0.113.45",
+   "maxAgeInDays": 90
+  },
+  "status": 200,
+  "body": {
+   "data": {
+    "ipAddress": "203.0.113.45",
+    "isPublic": true,
+    "abuseConfidenceScore": 87,
+    "countryCode": "NL",
+    "usageType": "Data Center/Web Hosting/Transit",
+    "isp": "Example Hosting BV",
+    "totalReports": 143,
+    "numDistinctUsers": 38,
+    "lastReportedAt": "2026-11-22T21:04:11+00:00"
+   }
+  }
+ },
+ {
+  "method": "GET",
+  "url": "https://api.abuseipdb.com/api/v2/check",
+  "params": {
+   "ipAddress": "198.51.100.23",
+   "maxAgeInDays": 90
+  },
+  "status": 200,
+  "body": {
+   "data": {
+    "ipAddress": "198.51.100.23",
+    "isPublic": true,
+    "abuseConfidenceScore": 0,
+    "countryCode": "GB",
+    "usageType": "Data Center/Web Hosting/Transit",
+    "isp": "Example Cloud Ltd",
+    "totalReports": 0,
+    "numDistinctUsers": 0
+   }
+  }
+ },
+ {
+  "method": "POST",
+  "url": "https://urlhaus-api.abuse.ch/v1/url/",
+  "data": {
+   "url": "https://rnicrosoft-secure-login.top/owa/verify?user=amy.jones"
+  },
+  "status": 200,
+  "body": {
+   "query_status": "no_results"
+  }
+ },
+ {
+  "method": "POST",
+  "url": "https://urlhaus-api.abuse.ch/v1/host/",
+  "data": {
+   "host": "rnicrosoft-secure-login.top"
+  },
+  "status": 200,
+  "body": {
+   "query_status": "no_results"
+  }
+ },
+ {
+  "method": "POST",
+  "url": "https://urlhaus-api.abuse.ch/v1/payload/",
+  "data": {
+   "sha256_hash": "27fe95ed8dc6b535728f9ebf1db8a0e1caef14d7b89219ef0f8f453df7a7885e"
+  },
+  "status": 200,
+  "body": {
+   "query_status": "no_results"
+  }
+ }
+]

@@ -1,0 +1,26 @@
+name: ci
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.10", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - run: pip install -e ".[dev]"
+      - run: ruff check .
+      - name: Tests (offline - API responses replayed from fixtures)
+        run: pytest -v
+      - name: Demo triage of every sample
+        run: |
+          for f in samples/*.eml; do
+            python -m triage email "$f" --fixtures tests/fixtures/responses.json --protect acme-logistics.co.uk > /dev/null
+          done

@@ -1,0 +1,39 @@
+X-Sample-Note: Fictional training sample. All names, domains and IPs are invented or from documentation ranges.
+Return-Path: <hr@acme-logistics.co.uk>
+Received: from EXCH01.acme.local (10.20.0.10) by EXCH02.acme.local
+ (10.20.0.11); Wed, 25 Nov 2026 09:00:02 +0000
+Authentication-Results: mx.acme-logistics.co.uk; spf=pass
+ smtp.mailfrom=acme-logistics.co.uk; dkim=pass header.d=acme-logistics.co.uk;
+ dmarc=pass header.from=acme-logistics.co.uk
+From: HR Team <hr@acme-logistics.co.uk>
+To: all-staff@acme-logistics.co.uk
+Subject: Action required: choose your 2027 benefits by Friday
+Date: Wed, 25 Nov 2026 09:00:00 +0000
+MIME-Version: 1.0
+Content-Type: multipart/alternative;
+ boundary="===============1911769259119319028=="
+
+--===============1911769259119319028==
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+
+Hi everyone,
+
+Benefits enrolment for 2027 is open. Please make your choices on the intranet=
+ by Friday:
+https://intranet.acme-logistics.co.uk/hr/benefits
+
+Thanks,
+HR Team
+
+--===============1911769259119319028==
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: quoted-printable
+MIME-Version: 1.0
+
+<html><body><p>Hi everyone,</p><p>Benefits enrolment for 2027 is open. Please=
+ make your choices by Friday:</p>
+<p><a href=3D"https://intranet.acme-logistics.co.uk/hr/benefits">intranet.acm=
+e-logistics.co.uk/hr/benefits</a></p><p>Thanks,<br>HR Team</p></body></html>
+
+--===============1911769259119319028==--
