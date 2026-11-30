@@ -11,7 +11,7 @@ Give it the `.eml` (or a pasted list of IOCs) and it will:
 
 [![ci](https://github.com/Khanu123/phishing-triage-automation/actions/workflows/ci.yml/badge.svg)](https://github.com/Khanu123/phishing-triage-automation/actions/workflows/ci.yml)
 
-It builds on my [phishing-email-analyzer](https://github.com/Khanu123/phishing-email-analyzer), which checks a single email. This project adds threat-intel enrichment and the analyst workflow around it.
+It grew out of an earlier single-email analyzer I wrote; this version adds threat-intel enrichment and the analyst workflow around it.
 
 ## Example tickets
 
