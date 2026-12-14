@@ -10,6 +10,7 @@ Give it the `.eml` (or a pasted list of IOCs) and it will:
 4. **Write the ticket**: verdict, evidence table, defanged IOCs, threat-intel results, MITRE ATT&CK, and response steps, as Markdown for the ticket or JSON for a SIEM/SOAR.
 
 [![ci](https://github.com/Khanu123/phishing-triage-automation/actions/workflows/ci.yml/badge.svg)](https://github.com/Khanu123/phishing-triage-automation/actions/workflows/ci.yml)
+![License](https://img.shields.io/badge/license-MIT-green)
 
 It grew out of an earlier single-email analyzer I wrote; this version adds threat-intel enrichment and the analyst workflow around it.
 
